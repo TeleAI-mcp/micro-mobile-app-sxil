@@ -1,2 +1,3 @@
-# micro-mobile-app-sxil
-Automated issue comment bot repository
+# Micro Mobile App Sxil
+
+Automated issue comment bot repository.
